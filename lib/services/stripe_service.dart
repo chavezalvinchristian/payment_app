@@ -32,7 +32,7 @@ class StripeService {
         Uri.parse('${StripeConfig.apiURL}/payment_intents'),
         headers: <String, String>{
           'Authorization': 'Bearer ${StripeConfig.secretKey}',
-          'Content Type': 'application/x-www-form-urlencoded',
+          'Content-Type': 'application/x-www-form-urlencoded',
         },
         body: <String, String>{
           'amount': amountInCentavos,
